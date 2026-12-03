@@ -7,5 +7,5 @@ e.name as Employee
 -- m.salary as manager_salary
 From Employee e 
 JOIN Employee m
-on e.managerId=m.id
+on e.managerID=m.id
 Where e.salary>m.salary ;
